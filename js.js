@@ -1,6 +1,11 @@
 let input = document.getElementById("input");
 let btn = document.getElementById("btn");
 let ul = document.getElementById("ul");
+let deleteAllBtn = document.getElementById("deleteAllBtn");
+
+deleteAllBtn.addEventListener("click", function () {
+    ul.innerHTML = "";
+});
 
 btn.addEventListener("click", function(){
 
@@ -22,4 +27,6 @@ btn.addEventListener("click", function(){
 });
 
 });
+
+
 
